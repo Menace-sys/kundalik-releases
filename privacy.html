@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kundalik — Maxfiylik siyosati</title>
 <style>
-  :root{--bg:#EEF1EC;--surface:#FBFCFA;--ink:#1D2740;--muted:#5D6779;--line:#D5DBD2;--accent:#1F5C6B}
-  @media (prefers-color-scheme:dark){:root{--bg:#13171F;--surface:#1A1F2A;--ink:#E4E8EF;--muted:#9AA3B3;--line:#2C3342;--accent:#6FB6C4}}
+  :root{--bg:#EEF1EC;--surface:#FBFCFA;--ink:#1D2740;--muted:#5D6779;--line:#D5DBD2;--accent:#2F63D8}
+  @media (prefers-color-scheme:dark){:root{--bg:#13171F;--surface:#1A1F2A;--ink:#E4E8EF;--muted:#9AA3B3;--line:#2C3342;--accent:#7FA6FF}}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Georgia,"Times New Roman",serif;padding:32px max(16px,env(safe-area-inset-left))}
   main{max-width:720px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,5vw,44px)}
@@ -27,27 +27,38 @@
 
 <section id="uz">
 <h1>Kundalik — Maxfiylik siyosati</h1>
-<p class="meta">Ishlab chiquvchi: Moonquill Studio · Kuchga kirgan sana: 2026-yil 15-oktabr</p>
+<p class="meta">Ishlab chiquvchi: Moonquill Studio · Kuchga kirgan sana: 2026-yil 15-oktabr · Yangilangan: 2026-yil 21-dekabr</p>
 
-<div class="box"><p><b>Qisqasi:</b> Kundalik sizning yozuvlaringizni hech qayerga yubormaydi. Ular faqat qurilmangizda, sizning parolingiz bilan shifrlangan holda saqlanadi. Biz ularni o‘qiy olmaymiz va ko‘ra olmaymiz.</p></div>
+<div class="box"><p><b>Qisqasi:</b> Kundalik sizning yozuvlaringizni hech qayerga yubormaydi. Ular faqat qurilmangizda shifrlangan holda saqlanadi. Biz ularni o‘qiy olmaymiz va ko‘ra olmaymiz.</p></div>
 
 <h2>Qanday ma’lumotlar saqlanadi</h2>
 <ul>
   <li>Kundalik yozuvlari, kayfiyat belgilari va teglar — faqat qurilmangizning o‘zida, AES-256 bilan shifrlangan holda.</li>
-  <li>Parolingiz hech qayerda saqlanmaydi. Undan faqat shifrlash kaliti hosil qilinadi.</li>
+  <li>Yozuvga qo‘shgan ovozli yozuvlaringiz va rasmlaringiz ham faqat qurilmangizda, shifrlangan holda saqlanadi.</li>
+  <li>Odatlar va eslatmalar ham faqat qurilmangizda saqlanadi. Ular bildirishnomada ko‘rinishi uchun shifrlanmaydi.</li>
+  <li>Sozlamalarda PIN-kod bilan himoyani yoqsangiz, shifrlash kaliti shu kod bilan qulflanadi. PIN-kodning o‘zi hech qayerda saqlanmaydi.</li>
   <li>Tiklash kodi ham saqlanmaydi — uni faqat siz bilasiz.</li>
+  <li>Barmoq izi yoki yuz bilan ochishni yoqsangiz, tekshiruvni telefoningizning o‘zi (Android) bajaradi. Barmoq izi yoki yuz ma’lumotlari ilovaga berilmaydi va hech qayerga yuborilmaydi.</li>
 </ul>
 
-<h2>Biz nimalarni yig‘maymiz</h2>
+<h2>Biz nimalarni yig‘MAYMIZ</h2>
 <ul>
   <li>Akkaunt, ism, telefon raqami yoki elektron pochta talab qilinmaydi.</li>
   <li>Reklama, kuzatuv (tracking) va statistika (analytics) vositalari yo‘q.</li>
-  <li>Joylashuv, kontaktlar, kamera yoki mikrofonga kirish so‘ralmaydi.</li>
+  <li>Joylashuv, kontaktlar yoki kameraga kirish so‘ralmaydi.</li>
   <li>Hech qanday ma’lumot uchinchi tomonlarga berilmaydi yoki sotilmaydi.</li>
 </ul>
 
+<h2>Ruxsatlar</h2>
+<ul>
+  <li><b>Mikrofon</b> — faqat ovozli yozuv uchun. Ovoz Telegramdagi ovozli xabar kabi faqat siz mikrofon tugmasini bosib turganingizda (yoki uni qulflab, to‘xtatguningizcha) yoziladi. Boshqa paytda mikrofon ishlatilmaydi. Yozuv qurilmangizda shifrlanadi va hech qayerga yuborilmaydi.</li>
+  <li><b>Rasmlar</b> — faqat siz tanlagan rasm yozuvga qo‘shiladi. Ilova galereyangizning qolgan qismini ko‘rmaydi.</li>
+  <li><b>Bildirishnomalar va aniq vaqtli signal</b> — siz qo‘ygan eslatma va odat eslatmalarini o‘z vaqtida ko‘rsatish uchun.</li>
+  <li><b>Tebranish</b> — vaqtni tanlash yoki surish kabi ayrim harakatlarda yengil tebranish uchun.</li>
+</ul>
+
 <h2>Zaxira nusxalar</h2>
-<p>«Zaxira nusxa olish» tugmasini bossangiz, yozuvlaringiz shifrlangan faylga saqlanadi. Bu faylni qayerga yuborishni (masalan, Telegram yoki Google Drive) faqat siz tanlaysiz. Fayl ichida ochiq matn yo‘q — uni parolingiz yoki tiklash kodisiz ochib bo‘lmaydi.</p>
+<p>«Zaxira nusxa olish» tugmasini bossangiz, yozuvlaringiz shifrlangan faylga saqlanadi. Bu faylni qayerga yuborishni (masalan, Telegram yoki Google Drive) faqat siz tanlaysiz. Fayl ichida ochiq matn yo‘q — uni zaxira paroli, PIN-kod yoki tiklash kodisiz ochib bo‘lmaydi.</p>
 
 <h2>Internetga ulanish</h2>
 <ul>
@@ -72,27 +83,38 @@
 
 <section id="en" lang="en">
 <h1>Kundalik — Privacy Policy</h1>
-<p class="meta">Developer: Moonquill Studio · Effective date: October 15, 2026</p>
+<p class="meta">Developer: Moonquill Studio · Effective date: October 15, 2026 · Updated: December 21, 2026</p>
 
-<div class="box"><p><b>In short:</b> Kundalik never sends your entries anywhere. They are stored only on your device, encrypted with your password. We cannot read or access them.</p></div>
+<div class="box"><p><b>In short:</b> Kundalik never sends your entries anywhere. They are stored only on your device, in encrypted form. We cannot read or access them.</p></div>
 
 <h2>What is stored</h2>
 <ul>
   <li>Diary entries, mood marks and tags — only on your device, encrypted with AES-256.</li>
-  <li>Your password is never stored; it is only used to derive the encryption key.</li>
+  <li>Voice recordings and photos you add to an entry are also stored only on your device, encrypted.</li>
+  <li>Habits and reminders are also stored only on your device. They are not encrypted, so they can be shown in notifications.</li>
+  <li>If you turn on PIN protection in Settings, the encryption key is locked with that PIN. The PIN itself is never stored.</li>
   <li>The recovery code is not stored either — only you know it.</li>
+  <li>If you turn on fingerprint or face unlock, the check is done by your phone (Android). Fingerprint and face data are never given to the app and never leave your device.</li>
 </ul>
 
 <h2>What we do NOT collect</h2>
 <ul>
   <li>No account, name, phone number or email is required.</li>
   <li>No advertising, tracking or analytics tools.</li>
-  <li>No access to location, contacts, camera or microphone.</li>
+  <li>No access to location, contacts or camera.</li>
   <li>No data is shared with or sold to third parties.</li>
 </ul>
 
+<h2>Permissions</h2>
+<ul>
+  <li><b>Microphone</b> — only for voice notes. Like a voice message in a chat app, sound is recorded only while you hold the microphone button (or after you lock it, until you stop). The microphone is not used at any other time. The recording is encrypted on your device and never sent anywhere.</li>
+  <li><b>Photos</b> — only the photo you pick is added to the entry. The app does not see the rest of your gallery.</li>
+  <li><b>Notifications and exact alarms</b> — to show the reminders and habit reminders you set, on time.</li>
+  <li><b>Vibration</b> — for a light vibration during some actions, such as picking a time or dragging.</li>
+</ul>
+
 <h2>Backups</h2>
-<p>When you tap “Back up”, your entries are saved to an encrypted file. You alone choose where to send it (for example, Telegram or Google Drive). The file contains no plain text and cannot be opened without your password or recovery code.</p>
+<p>When you tap “Back up”, your entries are saved to an encrypted file. You alone choose where to send it (for example, Telegram or Google Drive). The file contains no plain text and cannot be opened without the backup password, your PIN or your recovery code.</p>
 
 <h2>Internet access</h2>
 <ul>
